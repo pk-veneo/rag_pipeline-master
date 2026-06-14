@@ -1,0 +1,2 @@
+Python is a versatile programming language that is widely used in various domains, including web development, data science, artificial intelligence, and more.
+    key features of Python include its simplicity, readability, and extensive libraries that make it a popular choice among developers.
